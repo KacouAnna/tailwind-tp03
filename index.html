@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAGGIE</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style type="text/tailwindcss">
+        @font-face {
+            font-family: "Magilio";
+            src: url("./fonts/Magilio DEMO.ttf") format("truetype");
+        }
+
+        @theme {
+            --font-magilio: "Magilio", serif;
+            --font-inter: "Inter", sans-serif;
+            --font-cormorant: "Cormorant Garamond", serif;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="w-full h-90 bg-[#8ED5F3]">
+            <div class="flex justify-center items-center h-full">
+                <h1 class="text-9xl font-magilio text-white text-center">BAGGIE</h1>
+                <img src="medias/sac.png" alt="Sac" class="w-40 h-40 sm:w-60 h-60 ">
+            </div>
+        </div>
+    </header>
+    <main class="font-inter">
+        <h2 class="font-cormorant text-3xl md:text-4xl font-bold text-center text-[#6E1F23] tracking-wider py-10">LA COLLECTION AZUR, ÉDITION CARMIN</h2>
+        <!-- Univers Azur -->
+        <section class="bg-[#EEF7FC] px-6 py-12">
+            <h3 class="font-cormorant italic text-3xl text-center text-[#1F5F82] mb-8">Azur</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto justify-items-center">
+                <!-- Cyan 1 -->
+                <article class="w-full max-w-xs flex flex-col bg-white rounded-xl overflow-hidden shadow-lg shadow-[#1F5F82]/10">
+                    <img src="medias/cyan1.png" alt="Sac Le Trapèze Céleste" class="w-full aspect-square object-cover">
+                    <div class="flex flex-1 flex-col items-center text-center gap-3 p-5">
+                        <h4 class="font-cormorant text-xl font-bold tracking-wider text-[#1F5F82]">LE TRAPÈZE CÉLESTE</h4>
+                        <p class="text-lg text-[#1A1A1A]">1 000 €</p>
+                        <p class="text-sm text-gray-600">Silhouette architecturale en cuir lisse satiné et anneaux argentés</p>
+                        <button class="mt-auto text-sm px-6 py-2 border border-[#1F5F82] text-[#1F5F82] rounded-full cursor-pointer transition duration-300 hover:bg-[#9DD3EF] hover:border-[#9DD3EF] hover:text-[#12384D] hover:-translate-y-1">Acheter</button>
+                    </div>
+                </article>
+                <!-- Cyan 2 -->
+                <article class="w-full max-w-xs flex flex-col bg-white rounded-xl overflow-hidden shadow-lg shadow-[#1F5F82]/10">
+                    <img src="medias/cyan2.png" alt="Sac Lune Azur" class="w-full aspect-square object-cover">
+                    <div class="flex flex-1 flex-col items-center text-center gap-3 p-5">
+                        <h4 class="font-cormorant text-xl font-bold tracking-wider text-[#1F5F82]">LUNE AZUR</h4>
+                        <p class="text-lg text-[#1A1A1A]">1 250 €</p>
+                        <p class="text-sm text-gray-600">Cuir de veau grainé bleu glacier et fermoir métallique minimaliste</p>
+                        <button class="mt-auto text-sm px-6 py-2 border border-[#1F5F82] text-[#1F5F82] rounded-full cursor-pointer transition duration-300 hover:bg-[#9DD3EF] hover:border-[#9DD3EF] hover:text-[#12384D] hover:-translate-y-1">Acheter</button>
+                    </div>
+                </article>
+                <!-- Cyan 3 -->
+                <article class="sm:col-span-2 sm:w-[calc(50%-1rem)] lg:col-span-1 lg:w-full w-full max-w-xs flex flex-col bg-white rounded-xl overflow-hidden shadow-lg shadow-[#1F5F82]/10">                    
+                    <img src="medias/cyan3.png" alt="Sac Écrin d'Opale" class="w-full aspect-square object-cover">
+                    <div class="flex flex-1 flex-col items-center text-center gap-3 p-5">
+                        <h4 class="font-cormorant text-xl font-bold tracking-wider text-[#1F5F82]">ÉCRIN D'OPALE</h4>
+                        <p class="text-lg text-[#1A1A1A]">1 000 €</p>
+                        <p class="text-sm text-gray-600">Cuir souple au toucher velouté rehaussé d'un fermoir bijou doré</p>
+                        <button class="mt-auto text-sm px-6 py-2 border border-[#1F5F82] text-[#1F5F82] rounded-full cursor-pointer transition duration-300 hover:bg-[#9DD3EF] hover:border-[#9DD3EF] hover:text-[#12384D] hover:-translate-y-1">Acheter</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!-- Univers Carmin -->
+        <section class="bg-[#F9EFEF] px-6 py-12">
+            <h3 class="font-cormorant italic text-3xl text-center text-[#6E1F23] mb-8">Carmin</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto justify-items-center">
+                <!-- Burberry 1 -->
+                <article class="w-full max-w-xs flex flex-col bg-white rounded-xl overflow-hidden shadow-lg shadow-[#6E1F23]/10">
+                    <img src="medias/burberry1.png" alt="Sac Le Croissant Rubis" class="w-full aspect-square object-cover">
+                    <div class="flex flex-1 flex-col items-center text-center gap-3 p-5">
+                        <h4 class="font-cormorant text-xl font-bold tracking-wider text-[#6E1F23]">LE CROISSANT RUBIS</h4>
+                        <p class="text-lg text-[#1A1A1A]">1 450 €</p>
+                        <p class="text-sm text-gray-600">Cuir lisse rouge carmin et médaillon doré signature</p>
+                        <button class="mt-auto text-sm px-6 py-2 border border-[#6E1F23] text-[#6E1F23] rounded-full cursor-pointer transition duration-300 hover:bg-[#6E1F23] hover:text-white hover:-translate-y-1">Acheter</button>
+                    </div>
+                </article>
+                <!-- Burberry 2 -->
+                <article class="w-full max-w-xs flex flex-col bg-white rounded-xl overflow-hidden shadow-lg shadow-[#6E1F23]/10">
+                    <img src="medias/burberry2.png" alt="Sac L'Audacieux" class="w-full aspect-square object-cover">
+                    <div class="flex flex-1 flex-col items-center text-center gap-3 p-5">
+                        <h4 class="font-cormorant text-xl font-bold tracking-wider text-[#6E1F23]">L'AUDACIEUX</h4>
+                        <p class="text-lg text-[#1A1A1A]">1 000 €</p>
+                        <p class="text-sm text-gray-600">Cuir embossé façon crocodile, bandoulière amovible et finitions or</p>
+                        <button class="mt-auto text-sm px-6 py-2 border border-[#6E1F23] text-[#6E1F23] rounded-full cursor-pointer transition duration-300 hover:bg-[#6E1F23] hover:text-white hover:-translate-y-1">Acheter</button>
+                    </div>
+                </article>
+                <!-- Burberry 3 -->
+                <article class="sm:col-span-2 sm:w-[calc(50%-1rem)] lg:col-span-1 lg:w-full w-full max-w-xs flex flex-col bg-white rounded-xl overflow-hidden shadow-lg shadow-[#6E1F23]/10">                 
+                    <img src="medias/burberry3.png" alt="Sac L'Impérial" class="w-full aspect-square object-cover">
+                    <div class="flex flex-1 flex-col items-center text-center gap-3 p-5">
+                        <h4 class="font-cormorant text-xl font-bold tracking-wider text-[#6E1F23]">L'IMPÉRIAL</h4>
+                        <p class="text-lg text-[#1A1A1A]">1 300 €</p>
+                        <p class="text-sm text-gray-600">Cuir bordeaux brillant à rabat, orné de breloques dorées porte-bonheur</p>
+                        <button class="mt-auto text-sm px-6 py-2 border border-[#6E1F23] text-[#6E1F23] rounded-full cursor-pointer transition duration-300 hover:bg-[#6E1F23] hover:text-white hover:-translate-y-1">Acheter</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="font-inter">
+            <div class="px-6 py-16 md:py-24 overflow-x-hidden">
+                <div class="max-w-5xl mx-auto space-y-16 md:space-y-28">
+                    <!-- Sac Cyan 1 -->
+                    <article class="grid grid-cols-1 md:grid-cols-2 items-center gap-8 md:gap-16">
+                        <div class="text-center md:text-left text-[#102336] order-2 md:order-1">
+                            <h3 class="text-lg font-bold text-center tracking-wider mb-4">Lune Azur</h3>
+                            <p class="text-lg leading-relaxed">
+                                Silhouette demi-lune confectionnée en cuir de veau grainé bleu glacier, soulignée d'un fermoir métallique brossé argenté et d'une poignée supérieure pour un porté main tout en finesse.
+                            </p>
+                        </div>
+                        <div class="flex justify-center order-1 md:order-2">
+                            <img src="medias/cyan1-1.png" alt="Sac Lune Azur" class="w-full max-w-[260px] md:max-w-xs rotate-6">
+                        </div>
+                    </article>
+                    <!-- Sac Cyan 2 -->
+                    <article class="grid grid-cols-1 md:grid-cols-2 items-center gap-8 md:gap-16">
+                        <div class="flex justify-center">
+                            <img src="medias/cyan2-2.png" alt="Sac Le Trapèze Céleste" class="w-full max-w-[280px] md:max-w-sm -rotate-6">
+                        </div>
+                        <div class="text-center md:text-left text-[#102336]">
+                            <h3 class="text-lg font-bold text-center tracking-wider mb-4">Le Trapèze Céleste</h3>
+                            <p class="text-lg leading-relaxed">
+                                Ligne architecturale en cuir de veau lisse satiné bleu ciel, rehaussée de soufflets géométriques, d'une double anse rigide et d'anneaux argentés surpiqués ton sur ton.
+                            </p>
+                        </div>
+                    </article>
+                    <!-- Sac Cyan 3 -->
+                    <article class="grid grid-cols-1 md:grid-cols-2 items-center gap-8 md:gap-16">
+                        <div class="text-center md:text-left text-[#102336] order-2 md:order-1">
+                            <h3 class="text-lg font-bold text-center tracking-wider mb-4">Écrin d'Opale</h3>
+                            <p class="text-lg leading-relaxed">
+                                Pochette souple au cadre dissimulé en cuir d'agneau velouté bleu azur, illuminée par un fermoir bijou doré brossé et une anse fine qui épouse délicatement l'arc du sac.
+                            </p>
+                        </div>
+                        <div class="flex justify-center order-1 md:order-2 md:relative md:-top-14">
+                            <img src="medias/cyan3-3.png" alt="Sac Écrin d'Opale" class="w-full max-w-[280px] md:max-w-sm -rotate-6">
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <div class="px-6 py-16 md:py-24 overflow-x-hidden">
+                <div class="max-w-5xl mx-auto space-y-16 md:space-y-28">
+
+                    <!-- Sac burberry 1 -->
+                    <article class="grid grid-cols-1 md:grid-cols-2 items-center gap-8 md:gap-16">
+                        <div class="flex justify-center">
+                            <img src="medias/burberry1-1.png" alt="Sac Le Croissant Rubis" class="w-full max-w-[280px] md:max-w-sm -rotate-6">
+                        </div>
+                        <div class="text-center md:text-left text-[#29090F]">
+                            <h3 class="text-lg font-bold text-center tracking-wider mb-4">Le Croissant Rubis</h3>
+                            <p class="text-lg leading-relaxed">
+                                Besace galbée en cuir de veau lisse mat rouge carmin, signée d'un médaillon circulaire doré au cœur ambré et d'une anse élancée pour un porté épaule sophistiqué.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Sac burberry 2 -->
+                    <article class="grid grid-cols-1 md:grid-cols-2 items-center gap-8 md:gap-16">
+                        <div class="text-center md:text-left text-[#29090F] order-2 md:order-1">
+                            <h3 class="text-lg font-bold text-center tracking-wider mb-4">L'Audacieux</h3>
+                            <p class="text-lg leading-relaxed">
+                                Sac structuré mariant cuir grainé et empiècement façon crocodile rouge profond, accompagné d'un fermoir monogramme doré brillant et d'une bandoulière amovible.
+                            </p>
+                        </div>
+                        <div class="flex justify-center order-1 md:order-2">
+                            <img src="medias/burberry2-2.png" alt="Sac L'Audacieux" class="w-full max-w-[260px] md:max-w-xs rotate-6">
+                        </div>
+                    </article>
+                    <!-- Sac burberry 3 -->
+                    <article class="grid grid-cols-1 md:grid-cols-2 items-center gap-8 md:gap-16">
+                        <div class="flex justify-center">
+                            <img src="medias/burberry3-3.png" alt="Sac L'Impérial" class="w-full max-w-[260px] md:max-w-xs -rotate-4">
+                        </div>
+                        <div class="text-center md:text-left text-[#29090F]">
+                            <h3 class="text-lg font-bold text-center tracking-wider mb-4">L'Impérial</h3>
+                            <p class="text-lg leading-relaxed">
+                                Modèle trapèze à rabat enveloppant en cuir verni texturé bordeaux grenat, paré d'une poignée souple et d'un bijou de sac amovible à breloques dorées porte-bonheur.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section>
+            <blockquote class="text-center leading-relaxed mt-30 text-lg md:text-xl italic px-6 py-12 md:py-16">
+                « Chaque sac raconte une histoire, chaque détail révèle un style. »
+            </blockquote>
+        </section>
+    </main>
+    <footer class="w-full h-90 bg-[#8ED5F3] font-magilio text-white p-10">
+        <div>
+            <ul class="divide-y divide-white divide-y-3 gap-40 w-1/4 text-2xl">
+                <li>Accueil</li>
+                <li>Nouveautés</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+        <div class="mx-auto text-center mt-17">
+            <h1 class="font-bold text-4xl sm:text-7xl">Merci d'être passé !</h1>
+        </div>
+    </footer>
+</body>
+</html>
